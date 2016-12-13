@@ -1,0 +1,11 @@
+-Fish Prices
+-Fishing companies stocks
+-Companies potentially leaving the UK
+-Changes in EU/foreign trade
+-Current volume of trade with EU
+-Scotland, fishing and EU vote relation
+-EU grants to industry in UK / Scotland
+-Environmental issues
+-Insignificance of the fishing industry's contribution to GDP / Insignificance of economic gains (vs environmental?)
+-Fishing Trade tariffs, compare with other non-EU countries
+-Explaination of EU regulations on fishing? (TAC, X miles from coast)
