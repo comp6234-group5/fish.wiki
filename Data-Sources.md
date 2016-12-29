@@ -17,3 +17,6 @@ The GBP drops in value after the Brexit vote. Don't talk to Charlie about this, 
 # UK Sea Fisheries Statistics
 
 Import/export statistics
+
+# UK Confidence in the Economy Survey
+http://www.gfk.com/en-gb/insights/report/uk-confidence/ 
